@@ -1,6 +1,10 @@
+import Mainlayout from "./dashboard/MainLayout";
 
 export default function Home() {
   return (
-   <>hello</> 
+   <>
+   <Mainlayout/>
+   <h2 className="bg-red-950">Hello world </h2>
+   </> 
   );
 }
