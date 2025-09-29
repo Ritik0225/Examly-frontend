@@ -4,7 +4,7 @@ export default function Home() {
   return (
    <>
    <Mainlayout/>
-   <h2 className="bg-red-950">Hello world </h2>
+   {/* <h2 className="bg-red-950">Hello world </h2> */}
    </> 
   );
 }
